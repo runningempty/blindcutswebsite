@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Case Chronology Engine",
+  "description": "Automated Clinical Case Validation & Master Chronology Engine for high-value litigation. Transform unstructured clinical charts into trial-ready binders, PubMed-linked validation, and Standard of Care alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

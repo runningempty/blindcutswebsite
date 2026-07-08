@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Fira+Code:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-gold-50: #f0fdf4; /* Map old gold-50 to light emerald-50 */
+  --color-gold-100: #d1fae5; /* Map gold-100 to emerald-100 */
+  --color-gold-400: #34d399; /* Map gold-400 to emerald-400 */
+  --color-gold-500: #10b981; /* Map gold-500 to emerald-500 */
+  --color-gold-600: #059669; /* Map gold-600 to emerald-600 */
+  --color-gold-700: #047857; /* Map gold-700 to emerald-700 */
+  --color-gold-900: #064e3b; /* Map gold-900 to emerald-900 */
+
+  --color-amber-400: #34d399; /* emerald-400 */
+  --color-amber-500: #10b981; /* emerald-500 */
+  --color-amber-600: #059669; /* emerald-600 */
+  --color-amber-700: #047857; /* emerald-700 */
+  --color-amber-950: #022c22; /* emerald-950 */
+
+  --color-emerald-500: #10b981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+}
+
+body {
+  background-color: #0F172A;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
+
